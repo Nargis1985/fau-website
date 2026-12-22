@@ -20,7 +20,7 @@ assets/video/           Hero background loop (muted, ~7 s) and its poster frame
 
 Home page sections, in order: hero (video background) → members & partners (two swipeable logo rows) → about + chairwoman's message + Asia FinTech Alliance map → FIBA 2027 band → research (market report) → programmes → membership → team → footer.
 
-FIBA page sections: hero → about → themes → format → speakers → FinTech Awards → tickets → partners → registration → footer.
+FIBA page sections: hero (audience photo + "Watch FIBA 2025" YouTube button) → about (The Crossroads, two days, photos, timeline 2024–2027) → preliminary topics → programme (Day 1 / Day 2) → last year's speakers → FIBA Awards 2027 nominations → sponsorship (packages without prices) → partners of past editions → contact → footer.
 
 ## Design rules (keep them)
 
@@ -36,10 +36,12 @@ FIBA page sections: hero → about → themes → format → speakers → FinTec
 | Task | Where |
 |---|---|
 | FIBA dates | Search `30–31 March 2027` and `March 30–31, 2027` in both HTML files |
-| Ticket prices | `fiba-2027/index.html`, section `id="tickets"` |
-| Registration form target | `fiba-2027/index.html`, `<form ... action=...>` (replace mailto with a Google Form / Tally link when ready) |
+| FIBA registration | Not open yet: the hero shows "Registration opens soon" (`<span class="btn fcta-1 soon">`). When a registration link exists, turn it into `<a href="LINK" class="btn fcta-1">Register</a>` and update the contact section text |
+| FIBA programme | `fiba-2027/index.html`, section `id="programme"`, one `<li>` per session |
+| FIBA speakers | `fiba-2027/index.html`, section `id="speakers"`; photo 240×240 JPG in `assets/images/speakers/` |
+| Sponsorship packages | `fiba-2027/index.html`, section `id="sponsorship"`. Do not publish prices |
 | Team member | `index.html`, `<div class="team">`; portrait goes to `assets/images/`, portrait crop 300×388, greyscale is applied by CSS |
-| LinkedIn links | `index.html`, `<a class="li" ...>` under each team member (currently LinkedIn search links, replace with real profile URLs) |
+| LinkedIn links | `index.html`, `<a class="li" ...>` under each team member |
 | Add a member logo | PNG with transparent background into `assets/logos/members/`, then add an `<img>` to BOTH halves of the members marquee (the row is duplicated for the infinite loop) |
 | Key numbers | Hero metrics and research findings in `index.html` (source: FAU Uzbekistan Fintech Market Report 2026) |
 | Social links | Search `t.me/`, `youtube.com/@FAUzbekistan`, `instagram.com/` — present in the header and footer of both pages |
