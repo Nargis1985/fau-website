@@ -76,6 +76,6 @@ FIBA page sections: hero (audience photo + "Watch FIBA 2025" YouTube button) →
 
 ## Hosting setup (for reference, do not change)
 
-- Hosting: Hostinger, folder `public_html`. WordPress stays installed there; this static site sits on top of it.
-- The `.htaccess` in `public_html` belongs to WordPress and is **not** in this repo. Its first line was set to `DirectoryIndex index.html index.php` so the new home page opens instead of WordPress. Never commit an `.htaccess` file.
-- Old WordPress pages and files (e.g. `/wp-content/uploads/...`) keep working.
+- Repository: `github.com/Nargis1985/fau-website`, branch `main`. Hostinger deploys every push automatically (hPanel → Websites → fintech-association.com → Advanced → GIT).
+- Hostinger puts the files into `public_html/site/`. WordPress stays installed in `public_html/` and keeps working (wp-admin, Forminator, old pages such as `/fiba-2026/`, files in `/wp-content/uploads/`).
+- `public_html/.htaccess` belongs to WordPress and is **not** in this repo. At its top there is a block `# BEGIN FAU static site … # END FAU static site` that serves files from `/site` at the root, so `fintech-association.com/` shows this site. Deleting that block brings the old WordPress home page back. Never commit an `.htaccess` file.
