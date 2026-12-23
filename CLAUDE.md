@@ -20,7 +20,7 @@ assets/video/           Hero background loop (muted, ~7 s) and its poster frame
 
 Home page sections, in order: hero (video background) → members & partners (two swipeable logo rows) → about + chairwoman's message + Asia FinTech Alliance map → FIBA 2027 band → research (market report) → programmes → membership → team → footer.
 
-FIBA page sections: hero (audience photo + "Watch FIBA 2025" YouTube button) → about (The Crossroads, two days, photos, timeline 2024–2027) → preliminary topics → programme (Day 1 / Day 2) → last year's speakers → FIBA Awards 2027 nominations → sponsorship (packages without prices) → partners of past editions → contact → footer.
+FIBA page sections: hero (audience photo + "Watch FIBA 2025" YouTube button) → about (The Crossroads, forum and startup track, photos, timeline 2024–2027) → preliminary topics → programme (one day, two tracks) → last year's speakers → FIBA Awards 2027 nominations → sponsorship (packages without prices) → partners of past editions → contact → footer.
 
 ## Design rules (keep them)
 
@@ -35,8 +35,8 @@ FIBA page sections: hero (audience photo + "Watch FIBA 2025" YouTube button) →
 
 | Task | Where |
 |---|---|
-| FIBA dates | Search `30–31 March 2027` and `March 30–31, 2027` in both HTML files |
-| FIBA registration | Not open yet: the hero shows "Registration opens soon" (`<span class="btn fcta-1 soon">`). When a registration link exists, turn it into `<a href="LINK" class="btn fcta-1">Register</a>` and update the contact section text |
+| FIBA dates | Search `30 March` and `March 30, 2027` in both HTML files |
+| FIBA registration | Open on Luma: https://luma.com/1g1a4pvl. Linked from the hero, about and contact sections of the FIBA page and the FIBA band on the home page. Approved guests get a Luma QR ticket |
 | FIBA programme | `fiba-2027/index.html`, section `id="programme"`, one `<li>` per session |
 | FIBA speakers | `fiba-2027/index.html`, section `id="speakers"`; photo 240×240 JPG in `assets/images/speakers/` |
 | Sponsorship packages | `fiba-2027/index.html`, section `id="sponsorship"`. Do not publish prices |
