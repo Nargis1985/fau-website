@@ -36,7 +36,7 @@ FIBA page sections: hero (audience photo + "Watch FIBA 2025" YouTube button) →
 | Task | Where |
 |---|---|
 | FIBA dates | Search `30 March` and `March 30, 2027` in both HTML files |
-| FIBA registration | Free for all participants. Open on Luma: https://luma.com/1g1a4pvl. Linked from the hero, about and contact sections of the FIBA page and the FIBA band on the home page. Approved guests get a Luma QR ticket |
+| FIBA registration | Free for all participants; buttons say "Attend FIBA". Open on Luma: https://luma.com/1g1a4pvl. Linked from the hero, about and contact sections of the FIBA page and the FIBA band on the home page. Approved guests get a Luma QR ticket |
 | FIBA programme | `fiba-2027/index.html`, section `id="programme"`, one `<li>` per session |
 | FIBA speakers | `fiba-2027/index.html`, section `id="speakers"`; photo 240×240 JPG in `assets/images/speakers/` |
 | Sponsorship packages | `fiba-2027/index.html`, section `id="sponsorship"`. Do not publish prices |

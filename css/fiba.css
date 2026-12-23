@@ -177,3 +177,5 @@
 .years{border-top:0}.yr{border-top:1px solid var(--lline)}
 .venue.contact a{width:100%}
 @media(max-width:700px){.spk.spx{grid-template-columns:repeat(3,1fr);gap:22px 12px}.spk.spx .sp b{font-size:13.5px}.spk.spx .sp span{font-size:11.5px}.spk.spx img{margin-bottom:10px}}
+
+@media(max-width:700px){.fh .cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fh .cta .btn{width:100%;justify-content:center;padding-left:6px;padding-right:6px;white-space:nowrap}.fh .cta .fcta-1{grid-column:1/-1}}
